@@ -1,0 +1,43 @@
+/* Hallmark · shape: A4 minutes, two sheets · genre: editorial · theme: custom · idea: "Silence answers for the council: the word Ja fills up day by day until the employer has really received another one." · vibe: "plain-spoken, workplace, ink on paper"
+ * paper: #fdfdfe · accent: ink #17191e · display: Golos Text 800 · body: Golos Text · signature: the council's own underlined word beside each resolution, the silent one small below it
+ * axes: light/grotesk-heavy/chromatic-yellow · posture: Restrained · contrast: pass · modes: light only, paper · scope: app · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R5 V4 · weakest: H, three equal resolutions; the word at the right edge leads the eye down the page */
+@import url('./tokens.css');
+@import url('./base.css');
+@page { size: A4; margin: 0; }
+:root { color-scheme: light; }
+body { font-size: 13px; line-height: 1.45; background: var(--surface-sunk); }
+main { display: grid; grid-template-columns: minmax(0, 794px); gap: 24px; justify-content: center; }
+.a4 { display: flex; flex-direction: column; width: 794px; max-width: 100%; min-height: 1122px; padding: 40px 60px 28px 76px; background: var(--plate); color: var(--plate-ink); }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 8px; border-bottom: 2px solid var(--plate-ink); }
+.von { font-size: 15px; font-weight: 650; }
+h1 { margin: 20px 0 12px; font-size: 27px; }
+.kopf { display: grid; gap: 4px; }
+.kopf div { display: grid; grid-template-columns: 132px minmax(0, 1fr); }
+dt, .nr, .lese { color: var(--ink-2); }
+.top { display: grid; grid-template-columns: minmax(0, 1fr) 152px; gap: 28px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line-strong); break-inside: avoid; }
+.top h2, .anlagen { max-width: none; font: 650 15px/1.3 var(--font-text); letter-spacing: 0; }
+blockquote { margin: 8px 0; font-size: 14px; }
+th, td { padding: 4px 12px 4px 0; }
+thead th { border-bottom-width: 1px; font-size: 12px; }
+.top table { margin-block: 4px 8px; }
+div.stand { display: grid; align-content: start; gap: 12px; }
+div.stand > .wort { justify-self: start; font-size: 62px; }
+.sonst { font-size: 12px; line-height: 1.35; }
+.sonst .kachel { width: 72px; height: 32px; margin-bottom: 4px; font-size: 19px; }
+.sonst .kachel:has([style*='1.141em']) { font-size: 30px; }
+.sign { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: auto; padding-top: 48px; }
+.sign p { padding-top: 4px; border-top: 1px solid var(--plate-ink); }
+footer { display: flex; justify-content: space-between; gap: 24px; margin-top: 16px; color: var(--ink-2); font-size: 12px; }
+.a4:last-child footer { margin-top: auto; }
+.liste { margin-top: 16px; }
+.liste th, .liste td { height: 46px; vertical-align: bottom; }
+.liste thead th { height: auto; }
+.liste th { white-space: nowrap; }
+.liste td:nth-child(3), .liste td:nth-child(4) { width: 72px; }
+.liste td:last-child { width: 224px; }
+.liste td:nth-child(n + 3) { border-bottom: 0; background: linear-gradient(var(--plate-ink), var(--plate-ink)) no-repeat 0 100% / calc(100% - 12px) 1px; }
+.anlagen { margin: 32px 0 8px; }
+.anl { list-style: decimal; padding-left: 20px; }
+@media screen and (max-width: 760px) { .a4 { padding: 24px 16px; } .top { grid-template-columns: minmax(0, 1fr); } .top table, .liste { display: block; overflow-x: auto; } footer, header { flex-wrap: wrap; } .kopf div { grid-template-columns: minmax(0, 1fr); } }
+@media print { body { background: none; } main { display: block; } .a4 { height: 1122px; min-height: 0; break-after: page; } .a4:last-child { break-after: auto; } * { print-color-adjust: exact; } }

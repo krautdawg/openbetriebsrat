@@ -1,0 +1,65 @@
+/* OpenBetriebsrat: what several pages share. Reference: DESIGN.md and docs/design/prototypes/{base,app}.css; the class names
+   are the same there. A lane brings its own file beside its page for anything only it needs. */
+
+/* Brand in the rail and the top bar */
+.wordmark { display: inline-flex; align-items: center; gap: var(--s-2); flex: 1; min-width: 0; min-height: var(--control-h); padding-left: var(--s-3); color: inherit; font: var(--weight-display) 1.0625rem/1.1 var(--font-display); letter-spacing: -0.02em; text-decoration: none; }
+.mark { flex: none; }
+
+/* The answer word: two copies of one outline, the upper one cut at the level --p. Its size is the font size of the tile. */
+/* The sizes of the tiles fit the German words; the wider English ones end at the edge of the tile. */
+.wort { position: relative; display: inline-block; flex: none; max-width: 94%; line-height: 0; }
+.wort svg { display: block; width: 100%; height: auto; fill: currentColor; }
+.wort .leer { color: var(--still-leer); }
+.wort .voll { position: absolute; inset: 0; color: var(--still-voll); clip-path: inset(calc(100% - 100% * var(--p)) 0 0 0); }
+/* A needed fact is missing: hatched, because nobody knows the level. */
+.wort.unklar .voll { mask-image: repeating-linear-gradient(135deg, var(--ink) 0 0.055em, transparent 0.055em 0.13em); }
+/* The council's own word, received by the employer: ink on paper, underlined like a signature. */
+.wort.eigen { padding-bottom: 0.13em; border-bottom: 0.06em solid currentColor; color: var(--ink); }
+.kachel { display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; min-height: 104px; background: var(--still); color: var(--still-voll); font-size: 48px; }
+.kachel:has(.eigen) { background: var(--surface); }
+@media (forced-colors: active) { .kachel, .wort { forced-color-adjust: none; } }
+
+/* Where a period stands, in words */
+.stand p { margin: 0; color: var(--ink-2); }
+.stand b { color: var(--ink); font-weight: 650; }
+.stand .ok { display: flex; align-items: center; gap: var(--s-2); color: var(--ok); }
+.stand .ok b { color: inherit; }
+
+/* Case list, used on the overview and under Anfragen */
+.vorgaenge { margin: var(--s-3) 0 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
+.vorgaenge > li { display: grid; grid-template-columns: 148px minmax(0, 4fr) minmax(0, 6fr) 12.75rem; gap: 0 var(--s-5); align-items: center; border-bottom: 1px solid var(--line); }
+.vorgaenge .kachel { align-self: stretch; min-height: 88px; margin-bottom: -1px; font-size: 41px; }
+.vorgaenge .kachel:is([data-word='yes'], [data-word='no']) { font-size: 52px; }
+.was h3 { margin: 0; font: 650 var(--text-md)/1.3 var(--font-text); }
+.was h3 a { display: inline-flex; align-items: center; min-height: 32px; color: var(--ink); text-decoration-color: var(--line-strong); text-underline-offset: 0.2em; }
+.was .nr { margin: 0; color: var(--ink-2); font-size: var(--text-sm); }
+.was abbr { text-decoration: none; }
+.vorgaenge .stand { padding-block: var(--s-3); font-size: var(--text-sm); line-height: 1.4; }
+@media (max-width: 1240px) {
+  .vorgaenge > li { grid-template-columns: 148px minmax(0, 1fr) 12.5rem; }
+  .vorgaenge .kachel { grid-row: 1 / 3; }
+  .vorgaenge .was { padding-top: var(--s-3); }
+  .vorgaenge .stand { grid-area: 2 / 2 / 3 / 3; padding-top: var(--s-1); }
+  .vorgaenge .btn { grid-area: 1 / 3 / 3 / 4; }
+}
+@media (max-width: 760px) {
+  .vorgaenge > li { grid-template-columns: 108px minmax(0, 1fr); gap: 0 var(--s-4); }
+  .vorgaenge .kachel { grid-area: 1 / 1 / 4 / 2; font-size: 30px; }
+  .vorgaenge .kachel:is([data-word='yes'], [data-word='no']) { font-size: 44px; }
+  .vorgaenge .stand { grid-area: 2 / 2; }
+  .vorgaenge .btn { grid-area: 3 / 2; margin-bottom: var(--s-4); }
+}
+
+/* Settings and set-up of the council */
+.council-form { max-width: 720px; }
+.council-form fieldset.form { min-width: 0; margin: 0; padding: 0; border: 0; }
+/* What applies now, between the explanation and the button that changes it */
+.section .state { margin: var(--s-3) 0; }
+.council-form h3 { margin: var(--s-4) 0 0; }
+.council-form h2 + p { margin-top: var(--s-2); }
+.council-form h3 + p { margin: 0; }
+.auth-card .actions-row { align-items: center; }
+.auth-card .actions-row .meta { margin-left: auto; }
+.reasons { margin: 0 0 var(--s-4); padding: 0; list-style: none; }
+.auth-card:has(.choice), .auth-card:has(.choice) ~ .auth-legal { max-width: 560px; }
+.auth-card h1:focus { outline: none; }

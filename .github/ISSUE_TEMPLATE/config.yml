@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Sicherheitslücke melden · Report a vulnerability
+    url: https://github.com/krautdawg/openbetriebsrat/security/policy
+    about: Bitte vertraulich melden, nicht als öffentliches Issue. Please report privately.
+  - name: Demo öffnen · Open the demo
+    url: https://openbetriebsrat.saas-killer.de/app/anmelden
+    about: OpenBetriebsrat ohne Installation ausprobieren. Try it without installing.

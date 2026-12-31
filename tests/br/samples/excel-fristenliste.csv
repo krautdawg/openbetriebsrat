@@ -1,0 +1,11 @@
+Nr;Eingang;Uhrzeit;Vorgang;§;Name;Unterlagen komplett;zuständig;Antwort am;Antwort zugegangen am;Bemerkung
+F1;15.03.2027;10:15;Einstellung;99;Beispiel, Erna;ja;BRV;;;
+F2;19.03.2027;09:30;Versetzung;99;Müster, Jörg;ja;PersA;;;Ostern!
+F3;18.03.2027;19:40;Kündigung ordentlich;102;Probe, Karl;ja;BRV;;;per Mail nach Feierabend
+F4;18.03.2027;11:00;Kündigung außerordentlich;102;Fiktiv, Rolf;ja;BRV;;;
+F5;16.03.2027;14:00;Einstellung;99;Muster, Ilse;nein;PersA;;;Bewerbungen fehlen
+F6;;;Umgruppierung;99;Alt, Martha;ja;;;;lag im Fach
+F7;10.03.2027;08:50;Einstellung;99;Still, Bernd;ja;PersA;16.03.2027;16.03.2027;verweigert, Beschluss 2027/014
+F8;09.03.2027;13:00;Eingruppierung;99;Kurz, Lena;ja;;;;
+F9;17.03.2027;10:00;Kündigung;102;Lang, Timo;ja;BRV;;;ordentlich oder fristlos?
+F10;10.03.2027;10:00;Versetzung;99;Neu, Aylin;ja;BRV;16.03.2027;;verschickt, keine Bestätigung

@@ -1,0 +1,105 @@
+/* Brand tokens of OpenBetriebsrat. Replaces src/web/styles/tokens.css of the chassis; same names, plus --still-*.
+   Two themes, one set of names: light-dark(light, dark) follows the system, data-theme="light|dark" on <html> overrides it.
+   One rule for colour: hi-vis yellow (--still) stands only where the employer has heard nothing yet. Everything the council
+   says or does itself is ink. Contrast figures: node contrast.mjs. */
+@import '@fontsource-variable/golos-text';
+
+:root {
+  color-scheme: light dark;
+
+  /* Surfaces: cool concrete */
+  --ground: light-dark(#eceef1, #15171b);
+  --surface: light-dark(#fbfcfd, #1f2228);         /* tables, sheets, inputs, the paper of an answered case */
+  --surface-sunk: light-dark(#dde1e7, #2d313a);
+  --rail: light-dark(#1e2128, #0b0c0f);            /* graphite: navigation, mail header; keep in step with BRAND.themeColor */
+  --rail-raised: light-dark(#383d48, #2a2e37);
+  --rail-ink: #f3f5f8;
+  --rail-ink-muted: #b6bdc9;
+
+  /* Ink */
+  --ink: light-dark(#17191e, #eff1f4);
+  --ink-2: light-dark(#414651, #c3c9d2);
+  --ink-3: light-dark(#575d69, #a3abb7);           /* meta, placeholders */
+  --ink-inverse: light-dark(#fbfcfd, #17191e);     /* on bars filled with --ink or --ok */
+  --ink-inverse-2: light-dark(#c3c9d2, #414651);
+  --line: light-dark(#cdd2da, #3a3f4a);            /* hairlines */
+  --line-strong: light-dark(#737a87, #838b99);     /* control borders */
+
+  --scrim: light-dark(rgb(23 25 30 / 0.4), rgb(0 0 0 / 0.62));
+
+  /* White plate with dark print, the same in both themes: PDF pictures, QR code, signed scans */
+  --plate: #fdfdfe;
+  --plate-ink: #17191e;
+
+  /* Action is ink: buttons, links, focus, selection. No hue, so that yellow keeps its one meaning. */
+  --accent: light-dark(#17191e, #eff1f4);
+  --accent-hover: light-dark(#3a3f4a, #ccd2db);
+  --accent-ink: light-dark(#fbfcfd, #17191e);
+  --accent-soft: light-dark(#d9dee6, #343944);
+  --focus: light-dark(#17191e, #eff1f4);
+  --focus-on-inverse: light-dark(#dcee5a, #4d5a00);
+
+  /* State */
+  --ok: light-dark(#1b6742, #82d3a4);              /* only "arrived at the employer" and "saved" */
+  --ok-soft: light-dark(#dcece3, #17352a);
+  --warn: light-dark(#5f5200, #dccb62);            /* a fact is missing */
+  --warn-soft: light-dark(#eeeccd, #35300f);
+  --danger: light-dark(#a81f2b, #ff9f99);          /* errors, deleting; never a deadline */
+  --danger-soft: light-dark(#f6e2e3, #45191d);
+  --demo: light-dark(#c4cad4, #434955);            /* demo banner only */
+  --demo-ink: light-dark(#17191e, #eff1f4);
+
+  /* The silent answer */
+  --still: light-dark(#d3e83a, #3b4309);           /* the field: the employer has heard nothing */
+  --still-leer: light-dark(#728200, #84923a);      /* the part of the word that is still free */
+  --still-voll: light-dark(#17191e, #f1f8c4);      /* the part that has run full, and text on the field */
+
+  /* Categories (chassis names) */
+  --court-blau: light-dark(#2a5d9c, #7eb0ea);
+  --court-gruen: light-dark(#1b6742, #6fc896);
+  --court-rot: light-dark(#a81f2b, #f28a86);
+  --court-gelb: light-dark(#857400, #d6c34f);
+  --court-orange: light-dark(#a9510f, #f0a56a);
+  --court-tuerkis: light-dark(#0f6f74, #5cc3c6);
+  --court-grau: light-dark(#626977, #a3abb7);
+  --court-schwarz: light-dark(#17191e, #dadfe6);
+
+  /* Type: one family; the display cut is its heaviest weight */
+  --font-text: 'Golos Text Variable', 'Golos Text', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Golos Text Variable', 'Golos Text', 'Segoe UI', system-ui, sans-serif;
+  --weight-display: 800;
+  --text-xs: 0.875rem;    /* 14px tab bar, day scale on phones */
+  --text-sm: 1rem;        /* 16px second lines, table heads */
+  --text-md: 1.125rem;    /* 18px body */
+  --text-lg: 1.25rem;     /* 20px */
+  --text-xl: 1.625rem;    /* 26px section heads */
+  --text-2xl: clamp(1.875rem, 1.3rem + 1.9vw, 2.625rem);  /* page titles: 30 to 42px */
+  --leading: 1.5;
+
+  /* Space: 8px grid, 4px half step */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+
+  --radius: 2px;
+  --control-h: 48px;
+  --rail-w: 256px;
+  --rail-w-collapsed: 72px;
+  --sheet-w: min(560px, 100%);
+  --shadow-sheet: -12px 0 32px light-dark(rgb(23 25 30 / 0.16), rgb(0 0 0 / 0.55)), 0 0 0 1px light-dark(transparent, #3a3f4a);
+  --shadow-pop: 0 16px 40px light-dark(rgb(23 25 30 / 0.2), rgb(0 0 0 / 0.6)), 0 0 0 1px light-dark(transparent, #3a3f4a);
+
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --t-fast: 150ms;
+  --t-med: 220ms;
+}
+
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+/* Paper stays paper: prints use the light values whatever the screen shows. */
+@media print { :root, :root[data-theme] { color-scheme: light; } }

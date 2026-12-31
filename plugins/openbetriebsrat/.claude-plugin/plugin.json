@@ -1,0 +1,21 @@
+{
+  "name": "openbetriebsrat",
+  "version": "0.1.0",
+  "description": "Connects Claude Code to an OpenBetriebsrat installation over MCP (OAuth sign-in, no token in any file): calculate the periods of a German works council and draft its agendas. No access to personnel cases or minutes.",
+  "author": {
+    "name": "OpenBetriebsrat",
+    "url": "https://github.com/krautdawg/openbetriebsrat"
+  },
+  "homepage": "https://github.com/krautdawg/openbetriebsrat/blob/main/plugins/openbetriebsrat/README.md",
+  "repository": "https://github.com/krautdawg/openbetriebsrat",
+  "privacyPolicyUrl": "https://github.com/krautdawg/openbetriebsrat/blob/main/plugins/openbetriebsrat/README.md#privacy",
+  "license": "AGPL-3.0-only",
+  "userConfig": {
+    "instance_url": {
+      "type": "string",
+      "title": "Adresse Deiner Installation",
+      "description": "Die Adresse, unter der Euer Betriebsrat die App betreibt, z. B. https://betriebsrat.example.org (ohne /mcp).",
+      "required": true
+    }
+  }
+}

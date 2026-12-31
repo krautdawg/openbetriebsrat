@@ -1,0 +1,13 @@
+Tomorrow is the last day: case 33
+
+Hello Otto,
+
+The employer has not received an answer to case 33 (section 102 BetrVG). The last day is Thursday, 25 March 2027. After that, consent is deemed to be given.
+
+Yes: The answer if you say nothing. 5 of 7 days are gone.
+
+Still missing: the resolution and the handover. No meeting has been called yet.
+
+Open case 33: https://br.example/app/vorgaenge/33
+
+This reminder goes to the chair and the deputy. Names and reasons are shown only in the app. The date is calculated from your entries: received 18 March 2027, one week.

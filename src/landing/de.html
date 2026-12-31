@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>OpenBetriebsrat: Software für Betriebsräte, Fristen, Sitzungen, Niederschriften</title>
+    <meta name="description" content="Quelloffene Software für Betriebsräte: Fristen nach § 99 und § 102 BetrVG, Sitzungen, Beschlüsse und Niederschriften. Demo ohne Registrierung." />
+    <link rel="canonical" href="https://openbetriebsrat.saas-killer.de/" />
+    <link rel="alternate" hreflang="de" href="https://openbetriebsrat.saas-killer.de/" />
+    <link rel="alternate" hreflang="en" href="https://openbetriebsrat.saas-killer.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://openbetriebsrat.saas-killer.de/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:site_name" content="OpenBetriebsrat" />
+    <meta property="og:title" content="Sagt Ihr nichts, heißt das Ja." />
+    <meta property="og:description" content="Quelloffene Software für Betriebsräte: Fristen nach § 99 und § 102 BetrVG, Sitzungen, Beschlüsse und Niederschriften. Demo ohne Registrierung." />
+    <meta property="og:url" content="https://openbetriebsrat.saas-killer.de/" />
+    <meta property="og:image" content="https://openbetriebsrat.saas-killer.de/landing/og-de.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ja, zur Hälfte mit Schwarz vollgelaufen: Von einer Woche nach § 99 BetrVG sind noch vier Tage übrig." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/app/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/app/assets/landing.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="b" viewBox="0 0 670 700"><path d="M0 700V0H405Q524 0 582 45Q640 90 640 187Q640 241 614 280Q587 318 540 335Q605 350 638 392Q670 434 670 502Q670 567 643 612Q616 656 558 678Q499 700 404 700ZM264 528H324Q371 528 388 516Q406 504 406 474Q406 445 388 433Q370 421 322 421H264ZM264 269H311Q345 269 360 258Q376 246 376 220Q376 194 360 183Q345 172 313 172H264Z"/></symbol><symbol id="w-ja" viewBox="0 0 1141 715"><path d="M280 715Q197 715 134 684Q70 652 35 587Q0 522 0 420H224Q224 464 234 482Q243 501 265 501Q283 501 292 494Q301 487 304 471Q306 455 306 430V0H570V430Q570 540 532 602Q494 664 428 690Q363 715 280 715ZM771 715Q714 715 674 692Q633 670 612 632Q591 593 591 545Q591 466 640 420Q689 374 796 374H911V360Q911 334 900 324Q889 313 871 313Q852 313 844 318Q835 324 831 335H621Q624 283 652 242Q679 202 735 178Q791 155 876 155Q951 155 1008 177Q1066 199 1098 248Q1131 297 1131 380V565Q1131 607 1134 638Q1136 670 1141 700H931Q927 689 924 676Q921 663 921 640Q903 670 871 692Q839 715 771 715ZM856 557Q875 557 887 550Q899 544 905 532Q911 519 911 500V490H856Q837 490 827 498Q817 506 817 523Q817 540 827 548Q837 557 856 557Z"/></symbol><symbol id="w-nein" viewBox="0 0 2123 755"><path d="M0 740V40H214L436 330V40H680V740H466L244 450V740ZM1006 755Q919 755 852 725Q786 695 748 635Q711 575 711 485V465Q711 375 746 315Q782 255 846 225Q911 195 996 195Q1142 195 1212 264Q1281 334 1281 470V530H934Q937 552 944 567Q952 582 967 590Q982 597 1006 597Q1034 597 1047 588Q1060 578 1066 565H1276Q1261 663 1192 709Q1124 755 1006 755ZM1001 353Q979 353 965 361Q951 369 944 382Q937 396 935 414H1063Q1061 396 1054 382Q1047 369 1034 361Q1022 353 1001 353ZM1312 740V210H1532V740ZM1422 160Q1362 160 1332 138Q1302 117 1302 80Q1302 43 1332 22Q1362 0 1422 0Q1482 0 1512 22Q1542 43 1542 80Q1542 117 1512 138Q1482 160 1422 160ZM1583 740V210H1787V270Q1805 239 1844 217Q1882 195 1948 195Q2033 195 2078 243Q2123 291 2123 385V740H1903V430Q1903 404 1892 388Q1881 373 1858 373Q1839 373 1826 380Q1814 387 1808 400Q1803 412 1803 430V740Z"/></symbol></svg>
+    <a class="skip" href="#inhalt">Zum Inhalt</a>
+    <div class="hero">
+      <header class="container top">
+        <span class="wordmark"><svg class="b-zeichen" viewBox="0 0 670 700" aria-hidden="true"><use href="#b" /></svg>OpenBetriebsrat</span>
+        <nav aria-label="Seite"><a href="#offen">Quellcode</a><a href="/?lang=en" hreflang="en" lang="en">English</a></nav>
+      </header>
+      <main id="inhalt" class="container hero-in">
+        <h1><span class="stumm">Sagt Ihr nichts, heißt das</span><span class="gesagt">Sagt Ihr es selbst, zählt Euer</span> <span class="wort stumm" role="img" aria-label="Ja" style="width:1.141em"><svg class="leer" viewBox="0 0 1141 715" aria-hidden="true"><use href="#w-ja"/></svg><svg class="voll" viewBox="0 0 1141 715" aria-hidden="true"><use href="#w-ja"/></svg></span><span class="wort eigen gesagt" role="img" aria-label="Nein" style="width:2.123em"><svg class="ganz" viewBox="0 0 2123 755" aria-hidden="true"><use href="#w-nein"/></svg></span></h1>
+        <fieldset class="tage">
+          <legend class="vh">Tag wählen: eine Woche nach § 99 BetrVG</legend>
+            <input type="radio" name="tag" id="t0" class="vh" /><label for="t0"><span>Di 16.<span class="monat">03.</span></span></label>
+            <input type="radio" name="tag" id="t1" class="vh" /><label for="t1"><span>Mi 17.<span class="monat">03.</span></span></label>
+            <input type="radio" name="tag" id="t2" class="vh" /><label for="t2"><span>Do 18.<span class="monat">03.</span></span></label>
+            <input type="radio" name="tag" id="t3" class="vh" checked /><label for="t3"><span>Fr 19.<span class="monat">03.</span></span></label>
+            <input type="radio" name="tag" id="t4" class="vh" /><label for="t4"><span>Sa 20.<span class="monat">03.</span></span></label>
+            <input type="radio" name="tag" id="t5" class="vh" /><label for="t5"><span>So 21.<span class="monat">03.</span></span></label>
+            <input type="radio" name="tag" id="t6" class="vh" /><label for="t6"><span>Mo 22.<span class="monat">03.</span></span><span class="zusatz">letzter Tag</span></label>
+            <input type="radio" name="tag" id="t7" class="vh" /><label for="t7"><span>Di 23.<span class="monat">03.</span></span><span class="zusatz">zu spät</span></label>
+        </fieldset>
+        <div class="hero-text"><p class="lead">Die quelloffene Software für Betriebsräte zählt mit, bis Eure Antwort ankommt.</p><a class="btn btn-primary" href="/app/">Demo öffnen</a></div>
+        <div class="hero-probe">
+          <p class="stand" role="status">
+              <span class="stumm r0">Noch sieben Tage</span>
+              <span class="stumm r1">Noch sechs Tage</span>
+              <span class="stumm r2">Noch fünf Tage</span>
+              <span class="stumm r3">Noch vier Tage</span>
+              <span class="stumm r4">Noch drei Tage</span>
+              <span class="stumm r5">Noch zwei Tage</span>
+              <span class="stumm r6">Heute ist der letzte Tag</span>
+              <span class="stumm r7">Vorbei: Eure Zustimmung gilt als erteilt</span>
+              <span class="gesagt">Eure Antwort ist angekommen</span>
+          </p>
+          <label class="schalter"><input type="checkbox" id="nein" />Nein beschließen und übergeben</label>
+        </div>
+      </main>
+    </div>
+
+    <section class="kette" aria-labelledby="h-kette">
+      <div class="container">
+        <h2 id="h-kette">Beschlossen heißt noch nicht beantwortet</h2>
+        <p class="unter">Das Wort zeigt nur, was beim Arbeitgeber angekommen ist.</p>
+        <ol>
+          <li>
+            <p class="wann">Mo 15. März</p>
+            <div><h3>Der Arbeitgeber legt eine Einstellung vor</h3><p>Ab morgen läuft eine Woche.</p></div>
+            <span class="kachel"><span class="wort" role="img" aria-label="Ohne Antwort: Ja, zu 0 Prozent abgelaufen" style="width:1.141em;--p:0"><svg class="leer" viewBox="0 0 1141 715" aria-hidden="true"><use href="#w-ja"/></svg><svg class="voll" viewBox="0 0 1141 715" aria-hidden="true"><use href="#w-ja"/></svg></span></span>
+          </li>
+          <li>
+            <p class="wann">Do 18. März</p>
+            <div><h3>Alle sind geladen</h3><p>Hanno hat Urlaub. Die App schlägt vor, wer ihn vertritt, und sagt, warum.</p></div>
+            <span class="kachel"><span class="wort" role="img" aria-label="Ohne Antwort: Ja, zu 29 Prozent abgelaufen" style="width:1.141em;--p:0.286"><svg class="leer" viewBox="0 0 1141 715" aria-hidden="true"><use href="#w-ja"/></svg><svg class="voll" viewBox="0 0 1141 715" aria-hidden="true"><use href="#w-ja"/></svg></span></span>
+          </li>
+          <li>
+            <p class="wann">Mo 22. März, 13:20</p>
+            <div><h3>Ihr verweigert die Zustimmung, 5 zu 1</h3><p>Beim Arbeitgeber ist davon noch nichts angekommen.</p></div>
+            <span class="kachel"><span class="wort" role="img" aria-label="Ohne Antwort: Ja, zu 86 Prozent abgelaufen" style="width:1.141em;--p:0.857"><svg class="leer" viewBox="0 0 1141 715" aria-hidden="true"><use href="#w-ja"/></svg><svg class="voll" viewBox="0 0 1141 715" aria-hidden="true"><use href="#w-ja"/></svg></span></span>
+          </li>
+          <li>
+            <p class="wann">Mo 22. März, 14:20</p>
+            <div><h3>Die Personalabteilung zeichnet ab</h3><p>Erst jetzt ist die Anfrage beantwortet.</p></div>
+            <span class="kachel"><span class="wort eigen" role="img" aria-label="Eure Antwort: Nein" style="width:2.123em"><svg class="ganz" viewBox="0 0 2123 755" aria-hidden="true"><use href="#w-nein"/></svg></span></span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="luecke" aria-labelledby="h-luecke">
+      <div class="container">
+        <span class="kachel"><span class="wort unklar" role="img" aria-label="Das Wort Ja, schraffiert: der Stand ist unklar" style="width:1.141em;--p:1"><svg class="leer" viewBox="0 0 1141 715" aria-hidden="true"><use href="#w-ja"/></svg><svg class="voll" viewBox="0 0 1141 715" aria-hidden="true"><use href="#w-ja"/></svg></span></span>
+        <div>
+          <h2 id="h-luecke">Fehlt eine Angabe, bleibt das Datum unklar</h2>
+          <dl>
+            <div><dt>Wann kam es an?</dt><dd>Ohne Eingang gibt es kein Datum. Die Anfrage steht ganz oben.</dd></div>
+            <div><dt>Sind die Unterlagen vollständig?</dt><dd>Die App nennt vorsorglich den frühen Tag und bereitet die Nachfrage als Brief vor.</dd></div>
+            <div><dt>Ordentlich oder fristlos?</dt><dd>Bis das klar ist, rechnet sie mit drei Tagen.</dd></div>
+            <div><dt>Fällt das Ende auf Karfreitag?</dt><dd>Du siehst beide Tage und wirst vor dem früheren erinnert.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="blick" aria-labelledby="h-blick">
+      <div class="container">
+        <div class="kopf"><h2 id="h-blick">Was heute hinausmuss, steht oben</h2><p>Zehn erfundene Anfragen aus der Demo. Namen erscheinen erst in der Anfrage selbst. Eure Excel-Liste könnt Ihr einlesen, die App rechnet jede Frist neu.</p></div>
+        <div class="bilder">
+          <picture><source media="(prefers-color-scheme: dark)" srcset="/landing/uebersicht-de-dark.webp" /><img src="/landing/uebersicht-de.webp" width="2560" height="1640" loading="lazy" alt="Übersicht der App: Anfragen in den Gruppen Klären und Heute, jede mit ihrem Wort, dem letzten Tag und dem nächsten Schritt" /></picture>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="/landing/telefon-de-dark.webp" /><img src="/landing/telefon-de.webp" width="780" height="1640" loading="lazy" alt="Dieselbe Übersicht auf dem Telefon" /></picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="papier" aria-labelledby="h-papier">
+      <div class="container">
+        <img src="/landing/niederschrift.webp" width="1240" height="1754" loading="lazy" alt="Muster einer Niederschrift mit erfundenen Angaben: Tagesordnung, Wortlaut, Stimmen und zwei Zeilen für Unterschriften" />
+        <div>
+          <h2 id="h-papier">Zwei Unterschriften, von Hand</h2>
+          <p>Die Niederschrift wächst aus der Tagesordnung. Ihr druckt sie, unterschreibt sie und legt den Scan dazu.</p><p>Danach ist der Text gesperrt. Einwände kommen als Anlage hinzu.</p>
+          <p><a href="/landing/niederschrift-muster.pdf">Muster ansehen (PDF)</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesen" aria-labelledby="h-lesen">
+      <div class="container">
+        <h2 id="h-lesen">Wer den Server betreibt, kommt an die Daten</h2>
+        <table>
+          <caption class="vh">Wer technisch an die Daten kommt</caption>
+          <thead><tr><th scope="col">Wo es läuft</th><th scope="col">Wer herankommt</th><th scope="col">Was dagegen hilft</th></tr></thead>
+          <tbody>
+              <tr><th scope="row">Beim Arbeitgeber</th><td>Seine IT, auch über Sicherungen</td><td>Schriftlich festlegen, wer Zugriff hat</td></tr>
+              <tr><th scope="row">Im Betriebsratsbüro</th><td>Wer ein Konto auf dem Rechner hat</td><td>Raum und Rechner abschließen, Sicherung selbst übernehmen</td></tr>
+              <tr><th scope="row">Bei einem Dienstleister</th><td>Dessen Betriebspersonal</td><td>Vertrag zur Auftragsverarbeitung, bevor echte Daten hineinkommen</td></tr>
+          </tbody>
+        </table>
+        <p class="unter">Eine Rolle für den Arbeitgeber gibt es in der App nicht.</p>
+      </div>
+    </section>
+
+    <section class="offen" id="offen" aria-labelledby="h-offen">
+      <div class="container">
+        <h2 id="h-offen">Quelloffen, bei Euch oder bei uns</h2>
+        <dl>
+          <div><dt>Selbst betreiben</dt><dd>Kostenlos und mit allen Funktionen. Lizenz: AGPL-3.0. <a href="https://github.com/krautdawg/openbetriebsrat">Quellcode ansehen</a></dd></div>
+          <!--interest--><div><dt>Betreiben lassen</dt><dd>Eine gehostete Version ist geplant und noch nicht buchbar. Erforderliche Kosten der Betriebsratsarbeit trägt der Arbeitgeber (§ 40 BetrVG). <a href="%CONTACT_URL%">Interesse melden</a> %INTEREST_NOTE%</dd></div><!--/interest-->
+          <!--signup--><div><dt>Betreiben lassen</dt><dd>Wir betreiben die App für Euch, 60 Tage kostenlos zum Testen und ohne Zahlungsdaten. Danach kostet sie je Betriebsrat und Jahr 948 € netto (1.128,12 € mit 19 % Umsatzsteuer). Den Vertrag schließt nur der Arbeitgeber: Er bestellt und zahlt online über einen Link, den Ihr ihm gebt. Bis er den Vertrag angenommen hat, bleiben Personalfälle zu. Erforderliche Kosten der Betriebsratsarbeit trägt er (§ 40 BetrVG). <a href="%CONTACT_URL%">Frage stellen</a><br /><a class="btn" href="%HOSTED_SIGNUP_URL%">Konto anlegen</a></dd></div><!--/signup-->
+          <div><dt>Mit KI-Agenten</dt><dd>Ein MCP-Server und ein Plugin für Claude sind dabei, der Zugang ist zu Beginn aus. Ein Agent rechnet Fristen und entwirft Tagesordnungen. Anfragen, Beschlüsse und Niederschriften bekommt er nicht zu sehen.</dd></div>
+          <div><dt>Noch nicht dabei</dt><dd>Betriebsratswahlen, Zeiterfassung, Ausschüsse, Ersatz über mehrere Listen hinweg. Personalräte und kirchliche Mitarbeitervertretungen haben ein anderes Recht.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="schluss">
+          <span class="wort eigen" role="img" aria-label="Ja, unterstrichen: Eure eigene Antwort" style="width:1.141em"><svg class="ganz" viewBox="0 0 1141 715" aria-hidden="true"><use href="#w-ja"/></svg></span>
+          <div><h2>Auch ein Ja sagt Ihr besser selbst</h2><a class="btn btn-primary" href="/app/">Demo öffnen</a></div>
+        </div>
+        <div class="fuss"><p>Alle Personen und Anfragen auf dieser Seite sind erfunden. Die App rechnet, erinnert und ordnet. Sie gibt keine Rechtsberatung.</p>%FOOTER%</div>
+      </div>
+    </footer>
+  </body>
+</html>

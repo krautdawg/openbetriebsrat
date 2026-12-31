@@ -1,0 +1,76 @@
+/* Hallmark · checked: 2026-12-29 · built: the project */
+/* Meetings: a paper agenda with large numbers, the invitation and the people beside it. Tokens only. */
+.meeting-form { max-width: 720px; margin-bottom: var(--s-6); }
+
+/* Lists of meetings */
+.sitzungen { margin: 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
+.sitzungen > li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) minmax(0, 3fr); gap: var(--s-1) var(--s-5); align-items: baseline; padding: var(--s-3) 0; border-bottom: 1px solid var(--line); }
+.sitzungen h3, .naechste h3 { margin: 0; font: 650 var(--text-md)/1.3 var(--font-text); }
+.sitzungen h3 a, .naechste h3 a { display: inline-flex; align-items: center; min-height: 32px; color: var(--ink); text-decoration-color: var(--line-strong); text-underline-offset: 0.2em; }
+.sitzungen p { margin: 0; color: var(--ink-2); font-size: var(--text-sm); }
+.naechste { padding-top: var(--s-3); border-top: 2px solid var(--ink); }
+
+/* One meeting */
+.sitzung { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s-7); align-items: start; }
+/* The tick of a success line sits on the text line. */
+.neben .alert-ok svg { vertical-align: -4px; }
+.sitzung h2 { margin: 0 0 var(--s-3); }
+.neben { display: grid; gap: var(--s-7); }
+.neben h3 { margin: var(--s-4) 0 0; font-size: var(--text-md); }
+.eigene { margin-bottom: var(--s-6); padding-block: var(--s-4); border-block: 2px solid var(--ink); max-width: 720px; }
+.eigene h2 { margin: 0; }
+.eigene p { margin: var(--s-2) 0 0; }
+
+.tops { margin: 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
+.tops > li { display: grid; grid-template-columns: 64px minmax(0, 1fr); padding: var(--s-4) 0; border-bottom: 1px solid var(--line); }
+.tops .nummer { font: var(--weight-display) 2.625rem/1 var(--font-display); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.top > p { margin: var(--s-1) 0 0; }
+.top h3 { margin: 0; font-size: var(--text-lg); line-height: 1.3; overflow-wrap: anywhere; }
+.top-fuss { display: flex; flex-wrap: wrap; gap: 0 var(--s-3); align-items: center; justify-content: space-between; margin-top: var(--s-1); }
+.moves { display: flex; }
+.moves .btn { width: var(--control-h); padding: 0; }
+.auf { min-height: var(--control-h); color: var(--ink); }
+.innen h4 { margin: var(--s-4) 0 var(--s-1); font: 650 var(--text-sm)/1.3 var(--font-text); }
+.innen p { margin: 0; max-width: 70ch; overflow-wrap: anywhere; }
+.wortlaut { white-space: pre-line; }
+.papiere { margin: 0; padding: 0; list-style: none; }
+.papiere li { padding: var(--s-2) 0; overflow-wrap: anywhere; }
+
+/* What is missing: words with a line around them, never yellow, which belongs to the answer word */
+.luecke, .entwurf { margin-top: var(--s-3); padding: var(--s-3); border: 1px solid var(--warn); }
+.luecke > p { margin: 0; color: var(--warn); font-weight: 600; }
+.luecke .btn { margin-top: var(--s-2); }
+.entwurf { border-color: var(--ink); }
+.entwurf p { margin: 0; }
+.page > .entwurf { margin: 0 0 var(--s-6); max-width: 720px; }
+.luecken { margin: var(--s-2) 0 var(--s-4); padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.luecken li { padding: var(--s-2) 0; border-bottom: 1px solid var(--line); color: var(--warn); font-weight: 600; }
+.papier summary { min-height: var(--control-h); align-content: center; cursor: pointer; font-weight: 600; }
+.papier .check { display: flex; }
+.arbeitgeber { display: grid; gap: var(--s-3); justify-items: start; margin-top: var(--s-5); padding-top: var(--s-4); border-top: 1px solid var(--line); }
+
+.leute { margin: var(--s-2) 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.leute > li { padding: var(--s-3) 0; border-bottom: 1px solid var(--line); }
+.leute p { margin: 0; overflow-wrap: anywhere; }
+.leute-tun { display: flex; flex-wrap: wrap; gap: 0 var(--s-4); align-items: center; }
+.leute-tun .auf { font-size: var(--text-sm); }
+.leute-tun .opened { padding-bottom: var(--s-2); }
+.leute .leute { margin: var(--s-3) 0 0 var(--s-5); }
+.leute .leute > li:last-child { border-bottom: 0; padding-bottom: 0; }
+:is(.tops, .sitzungen, .leute) > li[data-over] :is(h3, h3 a, .wer) { color: var(--ink-3); text-decoration: line-through; }
+
+.opened { flex-basis: 100%; min-width: 0; }
+.opened .inline-form { margin-top: 0; }
+.inline-form p { margin: 0; }
+.inline-form .field { min-width: 0; }
+.inline-form .select { width: 100%; text-overflow: ellipsis; }
+.inline-form fieldset.form { min-width: 0; margin: 0; padding: 0; border: 0; gap: 0; }
+.inline-form .actions-row { margin-top: 0; }
+
+@media (max-width: 1080px) { .sitzung { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 760px) {
+  .sitzungen > li { grid-template-columns: minmax(0, 1fr); }
+  .tops > li { grid-template-columns: 44px minmax(0, 1fr); }
+  .tops .nummer { font-size: 1.875rem; }
+  .leute .leute { margin-left: var(--s-4); }
+}

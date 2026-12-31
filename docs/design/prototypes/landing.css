@@ -1,0 +1,158 @@
+/* Hallmark · shape: one sentence whose last word fills the first screen, then one case as a chain down a yellow column · genre: editorial · theme: custom · job: try · idea: "Silence answers for the council: the word Ja fills up day by day until the employer has really received another one." · vibe: "plain-spoken, urgent, workplace, hi-vis and ink"
+ * paper: #eceef1 and field #d3e83a · accent: ink #17191e · display: Golos Text 900 and 800 · body: Golos Text · hero: the headline runs into the word, the days stand beside it as its scale and can be picked · nav: wordmark and two text links, no button · footer: the council's own underlined word beside the last action, one line of legal text · imagery: the product, built (screens and the printed minutes) · signature: the silent answer, a word that fills with ink
+ * hero-review: in-thread, no subagent here · fix · finish-review: in-thread · gap: none
+ * axes: light/grotesk-heavy/chromatic-yellow · posture: Committed, hi-vis yellow is the field of every unanswered case and leaves when the answer has arrived · contrast: pass · fold: pass · modes: light+dark · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H5 E4 S5 R4 V4 · weakest: R, the hero carried three extra lines of explanation; the day scale and one status line replaced them */
+/* Hallmark · dismissed 58 · the h1 holds two sentences, Sagt Ihr nichts and Sagt Ihr es selbst, and shows only one of them: five words and the big word; the 91 words at y 5250 span two sections, the offers and the closing line */
+@import url('./tokens.css');
+@import url('./base.css');
+
+.container { width: 100%; max-width: 1320px; margin-inline: auto; padding-inline: var(--s-7); }
+section > .container { padding-block: 128px; }
+h2 { font-size: clamp(2rem, 1.2rem + 2.8vw, 3.5rem); max-width: 16em; }
+.unter { margin-top: var(--s-4); color: var(--ink-2); font-size: var(--text-lg); }
+.top { display: flex; justify-content: space-between; align-items: center; gap: var(--s-4); min-height: 72px; }
+.top nav { display: flex; gap: var(--s-5); }
+.top nav a { display: inline-flex; align-items: center; min-height: 48px; color: inherit; }
+.b-zeichen { flex: none; width: 22px; height: auto; fill: currentColor; }
+
+/* Hero: yellow while the employer has heard nothing, paper once the answer is there */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; min-height: min(100dvh, 960px); background: var(--still); color: var(--still-voll); }
+.hero-in { --row: clamp(40px, 7.6dvh, 66px); display: grid; grid-template-columns: calc(var(--row) * 11.2) minmax(0, 10rem) minmax(0, 1fr); gap: 0 var(--s-6); align-items: end; align-content: center; padding-bottom: clamp(28px, 6dvh, 64px); }
+.hero h1 { display: contents; line-height: 1; }
+.hero h1 > span:not(.wort) { grid-column: 1 / 4; padding-block: clamp(4px, 1.5dvh, 20px) clamp(16px, 3dvh, 36px); font-size: clamp(2.125rem, 6.1vw, 5.25rem); line-height: 1.04; letter-spacing: -0.03em; }
+.hero h1 .wort { grid-column: 1; grid-row: 2 / 4; font-size: calc(var(--row) * 7 / 0.715); }
+.hero h1 .wort.eigen { font-size: calc(var(--row) * 7 / 1.42); }
+.wort .voll { transition: clip-path 400ms var(--ease); }
+.tage { grid-column: 2; grid-row: 2 / 4; display: flex; flex-direction: column-reverse; }
+.tage label { position: relative; display: flex; flex-wrap: wrap; align-content: center; gap: 0 var(--s-2); height: var(--row); padding-left: var(--s-3); font-size: var(--text-sm); line-height: 1.15; cursor: pointer; }
+.tage label { box-shadow: inset 0 1.5px 0 var(--still-leer); }
+.tage label:hover { background: color-mix(in oklab, var(--still-leer) 30%, var(--still)); }
+.tage input:checked + label { box-shadow: none; background: var(--still-voll); color: var(--still); font-weight: 650; }
+.tage input:focus-visible + label { outline: 3px solid var(--still-voll); outline-offset: 3px; z-index: 1; }
+.tage .zusatz { font-weight: 400; }
+.hero-text { grid-column: 3; grid-row: 2; align-self: start; padding-left: var(--s-4); }
+.hero-probe { grid-column: 3; grid-row: 3; padding-left: var(--s-4); }
+.lead { max-width: 25ch; margin-bottom: var(--s-5); font-size: 1.375rem; line-height: 1.35; }
+.stand { min-height: 2.3em; font: 800 clamp(1.5rem, 2.2vw, 1.75rem)/1.12 var(--font-display); letter-spacing: -0.02em; }
+.schalter { display: inline-flex; align-items: center; gap: var(--s-3); min-height: 48px; margin-top: var(--s-2); font-weight: 650; line-height: 1.25; cursor: pointer; }
+.schalter input { flex: none; width: 24px; height: 24px; margin: 0; border-radius: var(--radius); box-shadow: 0 0 0 1.5px currentColor; }
+.gesagt, .stand .stumm { display: none; }
+.hero:has(#t0:checked) { --p: calc(0 / 7); } .hero:has(#t0:checked) .r0 { display: inline; }
+.hero:has(#t1:checked) { --p: calc(1 / 7); } .hero:has(#t1:checked) .r1 { display: inline; }
+.hero:has(#t2:checked) { --p: calc(2 / 7); } .hero:has(#t2:checked) .r2 { display: inline; }
+.hero:has(#t3:checked) { --p: calc(3 / 7); } .hero:has(#t3:checked) .r3 { display: inline; }
+.hero:has(#t4:checked) { --p: calc(4 / 7); } .hero:has(#t4:checked) .r4 { display: inline; }
+.hero:has(#t5:checked) { --p: calc(5 / 7); } .hero:has(#t5:checked) .r5 { display: inline; }
+.hero:has(#t6:checked) { --p: calc(6 / 7); } .hero:has(#t6:checked) .r6 { display: inline; }
+.hero:has(#t7:checked) { --p: calc(7 / 7); } .hero:has(#t7:checked) .r7 { display: inline; }
+.hero .stumm.wort { --p: inherit !important; }
+/* Answered in time: the field drains to paper. On the day after, the answer comes too late and the word stays. */
+.hero:has(#nein:checked):not(:has(#t7:checked)) { background: var(--surface); color: var(--ink); }
+.hero:has(#nein:checked):not(:has(#t7:checked)) .stumm { display: none; }
+.hero:has(#nein:checked):not(:has(#t7:checked)) .gesagt { display: inline-block; }
+.hero:has(#nein:checked):not(:has(#t7:checked)) .tage label:hover { background: var(--surface-sunk); }
+.hero:has(#nein:checked):not(:has(#t7:checked)) .tage input:checked + label { background: var(--ink); color: var(--surface); }
+.hero:has(#nein:checked):not(:has(#t7:checked)) .tage input:focus-visible + label { outline-color: var(--focus); }
+
+/* One case: the yellow column ends where the answer arrives */
+.kette ol { margin-top: var(--s-7); border-top: 2px solid var(--ink); }
+.kette li { display: grid; grid-template-columns: 11rem minmax(0, 1fr) 300px; gap: var(--s-6); align-items: center; border-bottom: 1px solid var(--line); }
+.kette .wann { font-weight: 650; }
+.kette h3 { font-size: var(--text-xl); line-height: 1.2; }
+.kette li p:not(.wann) { margin-top: var(--s-2); color: var(--ink-2); }
+.kette .kachel { height: 168px; margin-block: 0 -1px; font-size: 128px; }
+.kette .kachel:has(.eigen) { font-size: 104px; background: var(--surface); }
+
+/* A missing fact */
+.luecke .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--s-8); align-items: stretch; padding-top: 0; }
+.luecke .kachel { min-height: 420px; font-size: clamp(200px, 27vw, 372px); }
+.luecke dl { margin-top: var(--s-6); }
+.luecke dl > div { padding-block: var(--s-4); border-top: 1px solid var(--line); }
+dt { font-size: var(--text-lg); font-weight: 650; }
+.luecke dd, .offen dd { margin-top: var(--s-1); color: var(--ink-2); }
+
+/* The app */
+.blick { background: var(--surface-sunk); }
+.kopf { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s-4) var(--s-8); align-items: end; margin-bottom: var(--s-7); }
+.kopf p { max-width: 46ch; }
+.bilder { display: grid; grid-template-columns: minmax(0, 1fr) 24%; gap: var(--s-6); align-items: end; }
+.bilder img { width: 100%; height: auto; box-shadow: var(--shadow-pop); }
+
+/* Paper */
+.papier .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s-8); align-items: center; padding-block: 152px; }
+.papier img { width: 100%; height: auto; box-shadow: var(--shadow-pop); }
+.papier p { max-width: 42ch; margin-top: var(--s-5); }
+
+/* Who can read along: graphite */
+.lesen { background: var(--rail); color: var(--rail-ink); }
+.lesen .container { padding-block: 112px; }
+.lesen table { margin-top: var(--s-7); font-size: var(--text-lg); }
+.lesen th, .lesen td { padding-block: var(--s-5); border-color: var(--rail-raised); }
+.lesen thead th { padding-block: var(--s-2); border-color: var(--rail-ink); color: var(--rail-ink-muted); }
+.lesen .unter { margin-top: var(--s-6); color: var(--rail-ink); font-weight: 650; }
+
+.offen dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-6) var(--s-8); margin-top: var(--s-7); }
+.offen dl > div { padding-top: var(--s-4); border-top: 2px solid var(--ink); }
+.offen dt { font-size: var(--text-xl); line-height: 1.3; }
+.offen dd { max-width: 46ch; }
+
+footer { background: var(--surface); }
+.schluss { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s-6) var(--s-8); align-items: center; padding-block: 104px 88px; }
+.schluss .wort { font-size: clamp(170px, 32vw, 420px); }
+.schluss .btn { margin-top: var(--s-6); }
+.fuss { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2) var(--s-6); padding-block: var(--s-4) var(--s-5); border-top: 1px solid var(--line); color: var(--ink-2); font-size: var(--text-sm); }
+.fuss nav { display: flex; gap: var(--s-5); }
+.fuss a { display: inline-flex; align-items: center; min-height: 48px; }
+
+@media (max-width: 1080px) {
+  .hero { min-height: 0; }
+  .hero-in { --row: min(62px, calc((100vw - 304px) / 11.2)); grid-template-columns: calc(var(--row) * 11.2) minmax(0, 1fr); }
+  .hero h1 > span:not(.wort) { grid-column: 1 / 3; font-size: clamp(2.125rem, 7vw, 4.5rem); }
+  .hero h1 .wort, .tage { grid-row: 2; }
+  .hero-text, .hero-probe { grid-column: 1 / 3; grid-row: auto; padding: var(--s-5) 0 0; }
+  .hero-text { grid-row: 3; }
+  .hero-probe { grid-row: 4; }
+  .lead { max-width: 34ch; }
+  .stand { min-height: 0; }
+  .papier h2 { font-size: 2rem; }
+  .kette li { grid-template-columns: minmax(0, 1fr) 240px; gap: var(--s-2) var(--s-5); }
+  .kette .wann { align-self: end; }
+  .kette li > div { grid-row: 2; align-self: start; }
+  .kette .kachel { grid-area: 1 / 2 / 3 / 3; }
+}
+@media (max-width: 760px) {
+  .container { padding-inline: var(--s-4); }
+  section > .container, .papier .container, .lesen .container { padding-block: 80px; }
+  .hero-in { --row: calc((100vw - 104px) / 11.2); grid-template-columns: calc(var(--row) * 11.2) minmax(0, 1fr); gap: 0 var(--s-2); }
+  .hero h1 > span:not(.wort) { padding-block: 0 var(--s-4); }
+  .tage label { height: max(24px, var(--row)); padding-left: var(--s-1); font-size: var(--text-xs); white-space: nowrap; }
+  .tage .monat { display: none; }
+  .top { gap: var(--s-2); }
+  .top nav { gap: var(--s-3); }
+  .top nav a { font-size: var(--text-sm); }
+  .top .wordmark { gap: var(--s-2); font-size: 1.125rem; }
+  .tage .zusatz { display: none; }
+  .lead { font-size: var(--text-lg); margin-bottom: var(--s-4); }
+  .btn { width: 100%; }
+  .kette li { grid-template-columns: minmax(0, 1fr) 124px; gap: var(--s-1) var(--s-4); }
+  .kette .wann { padding-top: var(--s-4); font-size: var(--text-sm); }
+  .kette li > div { padding-bottom: var(--s-4); }
+  .kette h3 { font-size: var(--text-lg); }
+  .kette .kachel { height: 100%; font-size: 72px; }
+  .kette .kachel:has(.eigen) { font-size: 50px; }
+  .luecke .container, .papier .container, .kopf, .offen dl, .schluss { grid-template-columns: minmax(0, 1fr); }
+  .luecke .container { padding-top: 0; }
+  .luecke .kachel { min-height: 240px; font-size: 240px; }
+  .bilder { grid-template-columns: minmax(0, 1fr); }
+  .bilder > :first-child { display: none; }
+  .papier img { order: 2; }
+  .lesen table, .lesen tbody, .lesen tr, .lesen th, .lesen td { display: block; }
+  .lesen thead { display: none; }
+  .lesen tr { padding-block: var(--s-4); border-bottom: 1px solid var(--rail-raised); }
+  .lesen tbody { border-top: 2px solid var(--rail-ink); }
+  .lesen th, .lesen td { padding: 0; border: 0; }
+  .lesen td:last-child { margin-top: var(--s-1); color: var(--rail-ink-muted); }
+  .schluss { padding-block: 72px 56px; }
+}
+@media (prefers-reduced-motion: reduce) { .wort .voll { transition: none; } }

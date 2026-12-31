@@ -1,0 +1,37 @@
+<!doctype html>
+<!-- Banner of the README, the plugin and the social preview: the silent Ja (DESIGN.md). Colours from ../tokens.css; render with render.mjs. -->
+<html lang="de"><meta charset="utf-8"><title>Banner</title>
+<style>
+@font-face{font-family:Golos;src:url(../fonts/golos-text-latin-ext-wght-normal.woff2);font-weight:400 900;unicode-range:U+0100-02FF}
+@font-face{font-family:Golos;src:url(../fonts/golos-text-latin-wght-normal.woff2);font-weight:400 900;unicode-range:U+0000-00FF,U+2000-206F}
+:root{--ground:light-dark(#eceef1,#15171b);--ink:light-dark(#17191e,#eff1f4);--ink-2:light-dark(#414651,#c3c9d2);--still:light-dark(#d3e83a,#3b4309);--leer:light-dark(#728200,#84923a);--voll:light-dark(#17191e,#f1f8c4);color-scheme:light}
+.dark{color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{--x:56px;height:100vh;display:grid;grid-template-columns:1fr 500px;background:var(--ground);color:var(--ink);font:450 25px/1.35 Golos,sans-serif;overflow:hidden}
+.say{display:flex;flex-direction:column;justify-content:space-between;padding:44px 32px 42px var(--x)}
+.mark{display:flex;align-items:center;gap:12px;font-weight:700;font-size:25px;line-height:1}
+.mark svg{height:28px}.mark path{fill:var(--ink)}
+h1{font-size:88px;font-weight:800;line-height:1;letter-spacing:-.035em}
+.sub{color:var(--ink-2);text-wrap:balance}
+.field{background:var(--still);color:var(--voll);display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:52px 40px 42px}
+.wort{position:relative;height:240px;aspect-ratio:1141/715}
+.wort svg{position:absolute;inset:0;width:100%;height:100%}
+.leer{fill:var(--leer)}.voll{fill:var(--voll);clip-path:inset(43% 0 0 0)}
+.when{font-weight:600;font-size:22px;white-space:nowrap}
+.compact{--x:28px;grid-template-columns:1fr;grid-template-rows:auto 1fr}
+.compact .say{padding:22px var(--x) 18px;gap:12px}.compact .mark{font-size:24px}.compact h1{font-size:51px}.compact .sub{display:none}
+.compact .field{flex-direction:row;padding:0 var(--x);justify-content:flex-start;gap:28px}.compact .wort{height:150px}.compact .when{white-space:normal;font-size:27px;line-height:1.25}
+.social{--x:64px;grid-template-columns:1fr 560px}.social .say{padding:60px 24px 60px var(--x)}.social .mark{font-size:34px}.social .mark svg{height:38px}.social h1{font-size:88px}.social .sub{font-size:31px}.social .field{padding:110px 40px 60px}.social .wort{height:300px}.social .when{font-size:27px}
+</style>
+<body>
+<div class="say">
+  <div class="mark"><svg viewBox="0 0 670 700"><path d="M0 700V0H405Q524 0 582 45Q640 90 640 187Q640 241 614 280Q587 318 540 335Q605 350 638 392Q670 434 670 502Q670 567 643 612Q616 656 558 678Q499 700 404 700ZM264 528H324Q371 528 388 516Q406 504 406 474Q406 445 388 433Q370 421 322 421H264ZM264 269H311Q345 269 360 258Q376 246 376 220Q376 194 360 183Q345 172 313 172H264Z"/></svg>OpenBetriebsrat</div>
+  <h1>Sagt Ihr nichts, heißt das</h1>
+  <p class="sub">Fristen, Sitzungen und Beschlüsse für Betriebsräte. Quelloffen.</p>
+</div>
+<div class="field">
+  <div class="wort"><svg class="leer" viewBox="0 0 1141 715"><path d="M280 715Q197 715 134 684Q70 652 35 587Q0 522 0 420H224Q224 464 234 482Q243 501 265 501Q283 501 292 494Q301 487 304 471Q306 455 306 430V0H570V430Q570 540 532 602Q494 664 428 690Q363 715 280 715ZM771 715Q714 715 674 692Q633 670 612 632Q591 593 591 545Q591 466 640 420Q689 374 796 374H911V360Q911 334 900 324Q889 313 871 313Q852 313 844 318Q835 324 831 335H621Q624 283 652 242Q679 202 735 178Q791 155 876 155Q951 155 1008 177Q1066 199 1098 248Q1131 297 1131 380V565Q1131 607 1134 638Q1136 670 1141 700H931Q927 689 924 676Q921 663 921 640Q903 670 871 692Q839 715 771 715ZM856 557Q875 557 887 550Q899 544 905 532Q911 519 911 500V490H856Q837 490 827 498Q817 506 817 523Q817 540 827 548Q837 557 856 557Z"/></svg><svg class="voll" viewBox="0 0 1141 715"><path d="M280 715Q197 715 134 684Q70 652 35 587Q0 522 0 420H224Q224 464 234 482Q243 501 265 501Q283 501 292 494Q301 487 304 471Q306 455 306 430V0H570V430Q570 540 532 602Q494 664 428 690Q363 715 280 715ZM771 715Q714 715 674 692Q633 670 612 632Q591 593 591 545Q591 466 640 420Q689 374 796 374H911V360Q911 334 900 324Q889 313 871 313Q852 313 844 318Q835 324 831 335H621Q624 283 652 242Q679 202 735 178Q791 155 876 155Q951 155 1008 177Q1066 199 1098 248Q1131 297 1131 380V565Q1131 607 1134 638Q1136 670 1141 700H931Q927 689 924 676Q921 663 921 640Q903 670 871 692Q839 715 771 715ZM856 557Q875 557 887 550Q899 544 905 532Q911 519 911 500V490H856Q837 490 827 498Q817 506 817 523Q817 540 827 548Q837 557 856 557Z"/></svg></div>
+  <p class="when">Vier von sieben Tagen sind vorbei</p>
+</div>
+<script>const p=new URLSearchParams(location.search);document.body.className=p.get('v');document.documentElement.className=p.get('theme')</script>
+</body></html>

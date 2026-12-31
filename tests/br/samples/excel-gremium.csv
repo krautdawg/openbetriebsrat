@@ -1,0 +1,11 @@
+Liste;Platz;Name;Geschlecht;Höchstzahl;Status;E-Mail
+A;1;Beispiel, Otto;m;90;Mitglied;otto@example.org
+A;2;Kurz, Lena;w;45;Mitglied;lena@example.org
+A;3;Probe, Hanno;m;30;Mitglied;hanno@example.org
+A;4;Muster, Paul;m;22,5;Mitglied;paul@example.org
+A;5;Ersatz, Emil;m;18;Ersatz;emil@example.org
+A;6;Ersatz, Frieda;w;15;Ersatz;frieda@example.org
+B;1;Müster, Käthe;w;50;Mitglied;kaethe@example.org
+B;2;Fiktiv, Axel;m;25;Mitglied;axel@example.org
+C;1;Still, Bodo;m;22;Mitglied;
+C;2;Reihe, Gerd;m;11;Ersatz;

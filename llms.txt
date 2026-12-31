@@ -1,0 +1,24 @@
+# OpenBetriebsrat
+
+> Open-source web app (AGPL-3.0-only) for works councils (Betriebsräte) in private companies in Germany. It calculates the periods for answering the employer under sections 99 and 102 of the Works Constitution Act (BetrVG), puts each request on an agenda, records resolutions, and prints the minutes and the answer. A request counts as answered only when its arrival at the employer is recorded. Self-hosted with Docker and PostgreSQL. It checks no grounds, says nothing about whether a resolution is valid, and gives no legal advice.
+
+App and guides are in German and English; letters and minutes are in German. Whoever runs the server can reach the data. Not part of version 1: works council elections, time recording, committees, central and group works councils, councils with one person, online voting. Staff councils of public authorities (Personalrat) and church staff representations (MAV) fall under other law, and the app is wrong for them. Lists come in as XLSX or CSV, so far tested only with invented files.
+
+## Guides
+
+- [Anleitung (Deutsch)](https://raw.githubusercontent.com/krautdawg/openbetriebsrat/main/docs/anleitung.md): the whole user guide in one file: setup, a request arrives, meeting, answer, substitutes, new term, erasing, error messages with limits, terms, what the app does not do
+- [User guide (English)](https://raw.githubusercontent.com/krautdawg/openbetriebsrat/main/docs/guide.md): the same guide in English, with the German terms
+
+## For AI assistants
+
+- [Connecting agents (MCP)](https://raw.githubusercontent.com/krautdawg/openbetriebsrat/main/docs/agents.md): how to connect Claude and other clients; an agent gets dates, neutral titles, periods and tasks, never personnel cases
+- [Tools of the MCP server](https://raw.githubusercontent.com/krautdawg/openbetriebsrat/main/docs/tools.md): every operation an assistant can call, generated from the code
+- [Skill](https://raw.githubusercontent.com/krautdawg/openbetriebsrat/main/plugins/openbetriebsrat/skills/openbetriebsrat/SKILL.md): how an agent works with OpenBetriebsrat
+
+## Optional
+
+- [README](https://raw.githubusercontent.com/krautdawg/openbetriebsrat/main/README.md): features, demo, installation
+- [Data protection and limits](https://raw.githubusercontent.com/krautdawg/openbetriebsrat/main/docs/datenschutz.md): who sees what, what is encrypted, when cases are erased (German)
+- [Installation](https://raw.githubusercontent.com/krautdawg/openbetriebsrat/main/docs/installation.md): three ways to host it, and who can read the data in each (German)
+- [Operations](https://raw.githubusercontent.com/krautdawg/openbetriebsrat/main/docs/operations.md): settings, backup, restore, updates (German)
+- [Rules for changes to the code](https://raw.githubusercontent.com/krautdawg/openbetriebsrat/main/AGENTS.md): for contributors (German)

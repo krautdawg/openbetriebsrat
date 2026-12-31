@@ -1,0 +1,17 @@
+{
+  "name": "openbetriebsrat",
+  "owner": {
+    "name": "OpenBetriebsrat",
+    "url": "https://github.com/krautdawg/openbetriebsrat"
+  },
+  "metadata": {
+    "description": "OpenBetriebsrat: connect Claude Code to your works council's OpenBetriebsrat."
+  },
+  "plugins": [
+    {
+      "name": "openbetriebsrat",
+      "source": "./plugins/openbetriebsrat",
+      "description": "Connects Claude Code to an OpenBetriebsrat installation over MCP (OAuth sign-in, no token in any file): calculate the periods of a German works council and draft its agendas. No access to personnel cases or minutes."
+    }
+  ]
+}

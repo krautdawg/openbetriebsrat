@@ -1,0 +1,114 @@
+/* Hallmark · checked: 2026-12-29 · built: the project */
+/* The running session, its minutes and the list of resolutions. Reference: docs/design/prototypes/app-sitzung.html and app.css. */
+.zurueck { margin: 0 0 var(--s-2); }
+.zurueck a { display: inline-flex; align-items: center; gap: var(--s-2); min-height: var(--control-h); color: var(--ink-2); font-size: var(--text-sm); }
+.laufend { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: var(--s-7); }
+.jetzt, .seitlich, .punkt, .niederschrift { display: grid; align-content: start; gap: var(--s-5); min-width: 0; }
+.jetzt > *, .punkt > *, .niederschrift > * { min-width: 0; margin: 0; }
+.jetzt h2, .niederschrift h2 { text-wrap: balance; }
+.jetzt p, .seitlich p, .punkt p, .niederschrift p { margin: 0; }
+.seitlich { gap: var(--s-7); }
+.seitlich h2 { font-size: var(--text-lg); }
+.seitlich h2 + p, .seitlich p + p { margin-top: var(--s-3); }
+
+/* Agenda: the way through the meeting */
+.ablauf { margin: var(--s-3) 0 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
+.ablauf li { border-bottom: 1px solid var(--line); }
+.ablauf button { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr); gap: var(--s-2); width: 100%; min-height: var(--control-h); padding: var(--s-3); border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.ablauf button:hover { background: var(--surface-sunk); }
+.ablauf [aria-current] button { background: var(--accent-soft); }
+.ablauf strong, .ablauf small { display: block; }
+.ablauf strong { font-weight: 650; line-height: 1.3; }
+.ablauf small { color: var(--ink-2); font-size: var(--text-sm); }
+
+/* The item: what silence means, who votes, the count */
+.lage { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: var(--s-5); align-items: center; }
+.lage .kachel { min-height: 112px; font-size: 60px; }
+.lage .kachel:is([data-word='yes'], [data-word='no']) { font-size: 80px; }
+.lage .stand + .stand, .lage .stand + p { margin-top: var(--s-2); }
+.stimmen { padding-top: var(--s-3); border-top: 1px solid var(--line); }
+.zaehl { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--s-4); }
+.zaehler > div { display: grid; grid-template-columns: 48px minmax(0, 1fr) 48px; }
+.zaehler .input { padding: 0; border-inline: 0; border-radius: 0; text-align: center; font-size: var(--text-xl); font-weight: 650; font-variant-numeric: tabular-nums; }
+.zaehler .btn { padding: 0; justify-content: center; }
+.jav { min-width: 0; margin: 0; padding: 0; border: 0; }
+.jav legend { padding: 0 0 var(--s-2); font-weight: 650; }
+.ergebnis { padding: var(--s-4) 0; border-block: 2px solid var(--ink); }
+.ergebnis h3 { margin: 0; font: var(--weight-display) var(--text-xl)/1.15 var(--font-display); letter-spacing: -0.02em; }
+.ergebnis p { margin-top: var(--s-1); color: var(--ink-2); }
+.mehr { padding-block: var(--s-2); border-top: 1px solid var(--line); }
+.mehr + .mehr { margin-top: calc(-1 * var(--s-5)); }
+.mehr summary { display: list-item; min-height: 32px; padding-block: var(--s-2); font-weight: 650; cursor: pointer; }
+.mehr[open] > :not(summary) { margin-block: var(--s-2) var(--s-3); }
+
+/* A stored resolution, in the item, in the minutes and in the list */
+.beschluss { display: grid; gap: var(--s-2); max-width: 76ch; }
+.beschluss p, .beschluss h2 { margin: 0; }
+.beschluss h2 { font: 650 var(--text-lg)/1.3 var(--font-text); letter-spacing: 0; }
+.beschluss h2 a { color: var(--ink); text-decoration-color: var(--line-strong); text-underline-offset: 0.2em; }
+.beschluss .nr { color: var(--ink-2); font-size: var(--text-sm); font-variant-numeric: tabular-nums; }
+.beschluss blockquote { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.beschluss blockquote::before { content: '„'; }
+.beschluss blockquote::after { content: '“'; }
+:lang(en) .beschluss blockquote::before { content: '“'; }
+:lang(en) .beschluss blockquote::after { content: '”'; }
+.beschluss .actions-row { margin-top: var(--s-2); }
+.ruht { display: grid; gap: var(--s-2); margin-top: var(--s-2); padding-top: var(--s-3); border-top: 1px solid var(--line); }
+.ruht dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, max-content)); gap: var(--s-3) var(--s-6); margin: 0; }
+.ruht dt { color: var(--ink-2); font-size: var(--text-sm); }
+.ruht dd { margin: 0; font-size: var(--text-lg); font-weight: 650; font-variant-numeric: tabular-nums; }
+.beschluesse { margin: var(--s-6) 0 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
+.beschluesse > li { padding-block: var(--s-5); border-bottom: 1px solid var(--line); }
+.suche { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto; align-items: end; max-width: 760px; }
+
+/* Attendance: one row per person, choices big enough for a finger */
+.anwesend th[scope='row'] { padding: var(--s-3) var(--s-3) var(--s-3) 0; background: none; border-bottom: 1px solid var(--line); color: var(--ink); font-size: var(--text-md); font-weight: 400; letter-spacing: 0; text-align: left; text-transform: none; white-space: normal; }
+.anwesend thead th:first-child { padding-left: 0; }
+.anwesend thead th { background: none; }
+.anwesend tbody tr:last-child :is(th, td) { border-bottom: 1px solid var(--line); }
+.anwesend .linklike { min-height: var(--control-h); font-size: var(--text-sm); text-align: left; white-space: nowrap; }
+.anwesend th b, .anwesend th span { display: block; }
+.anwesend th span { color: var(--ink-2); font-size: var(--text-sm); }
+.anwesend tbody tr:hover { background: none; }
+.wahl { display: flex; gap: 0 var(--s-4); margin: 0; padding: 0; border: 0; }
+.wahl label { display: inline-flex; align-items: center; gap: var(--s-2); min-height: var(--control-h); font-size: var(--text-sm); white-space: nowrap; cursor: pointer; }
+.wahl input { width: 20px; height: 20px; margin: 0; accent-color: var(--accent); }
+.spanne { display: grid; gap: var(--s-2); }
+.spanne .select { font-size: var(--text-sm); }
+
+/* Minutes */
+.fehlt { margin: var(--s-3) 0 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
+.fehlt li { padding: var(--s-2) 0; border-bottom: 1px solid var(--line); }
+.jetzt .section, .niederschrift .section { display: grid; gap: var(--s-4); margin-top: var(--s-5); }
+.jetzt .section > h2, .niederschrift .section > h2 { margin: 0; }
+.niederschrift { max-width: 860px; }
+.niederschrift .facts > div { display: contents; }
+.niederschrift .punkt { gap: var(--s-3); padding-top: var(--s-5); border-top: 1px solid var(--line); }
+.niederschrift .punkt > h2 { font-size: var(--text-lg); }
+.niederschrift .text, .niederschrift dd { white-space: pre-line; overflow-wrap: anywhere; }
+.mitstimmen, .scans { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.mitstimmen li, .scans li { padding: var(--s-3) 0; border-bottom: 1px solid var(--line); }
+.mitstimmen span { color: var(--ink-2); }
+.bestaetigen { max-width: 860px; margin-bottom: var(--s-6); padding-block: var(--s-4); border-block: 2px solid var(--ink); }
+.bestaetigen p { margin: var(--s-1) 0 0; }
+
+@media (max-width: 1100px) { .laufend { grid-template-columns: minmax(0, 1fr); gap: var(--s-6); } }
+@media (max-width: 760px) {
+  .jetzt .btn, .niederschrift .btn { height: auto; min-height: var(--control-h); white-space: normal; }
+  .wahl { flex-wrap: wrap; }
+  .lage { grid-template-columns: 116px minmax(0, 1fr); gap: var(--s-4); align-items: start; }
+  .lage .kachel { min-height: 72px; font-size: 32px; }
+  .lage .kachel:is([data-word='yes'], [data-word='no']) { font-size: 46px; }
+  .zaehl { grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: var(--s-3) var(--s-2); }
+  .zaehler > div { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .zaehler .input { grid-area: 1 / 1 / 2 / 3; border-inline: 2px solid var(--line-strong); }
+  .zaehler .btn { margin-top: -2px; }
+  .suche { grid-template-columns: minmax(0, 1fr); }
+  .anwesend, .anwesend tbody, .anwesend tr, .anwesend tbody tr :is(td, th[scope='row']) { display: block; height: auto; padding: 0; border: 0; }
+  .anwesend thead { display: none; }
+  .anwesend { border-top: 2px solid var(--ink); }
+  .anwesend tr { padding-block: var(--s-3); border-bottom: 1px solid var(--line); }
+  .spanne { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .niederschrift .facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .niederschrift .facts dd { margin-bottom: var(--s-3); }
+}

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>OpenBetriebsrat: software for German works councils, deadlines, meetings, minutes</title>
+    <meta name="description" content="Open-source software for works councils in Germany: periods under sections 99 and 102 BetrVG, meetings, resolutions and minutes. Demo without registration." />
+    <link rel="canonical" href="https://openbetriebsrat.saas-killer.com/" />
+    <link rel="alternate" hreflang="de" href="https://openbetriebsrat.saas-killer.de/" />
+    <link rel="alternate" hreflang="en" href="https://openbetriebsrat.saas-killer.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://openbetriebsrat.saas-killer.de/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:site_name" content="OpenBetriebsrat" />
+    <meta property="og:title" content="If you say nothing, it means Yes." />
+    <meta property="og:description" content="Open-source software for works councils in Germany: periods under sections 99 and 102 BetrVG, meetings, resolutions and minutes. Demo without registration." />
+    <meta property="og:url" content="https://openbetriebsrat.saas-killer.com/" />
+    <meta property="og:image" content="https://openbetriebsrat.saas-killer.com/landing/og-en.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Yes, half filled with black: four days are left of the week under section 99 BetrVG." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/app/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/app/assets/landing.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="b" viewBox="0 0 670 700"><path d="M0 700V0H405Q524 0 582 45Q640 90 640 187Q640 241 614 280Q587 318 540 335Q605 350 638 392Q670 434 670 502Q670 567 643 612Q616 656 558 678Q499 700 404 700ZM264 528H324Q371 528 388 516Q406 504 406 474Q406 445 388 433Q370 421 322 421H264ZM264 269H311Q345 269 360 258Q376 246 376 220Q376 194 360 183Q345 172 313 172H264Z"/></symbol><symbol id="w-yes" viewBox="0 0 1844 715"><path d="M248 700V455L0 0H302L389 185L468 0H740L512 455V700ZM1028 715Q941 715 874 685Q808 655 770 595Q733 535 733 445V425Q733 335 768 275Q804 215 868 185Q933 155 1018 155Q1164 155 1234 224Q1303 294 1303 430V490H956Q959 512 966 527Q974 542 989 550Q1004 557 1028 557Q1056 557 1069 548Q1082 538 1088 525H1298Q1283 623 1214 669Q1146 715 1028 715ZM1023 313Q1001 313 987 321Q973 329 966 342Q959 356 957 374H1085Q1083 356 1076 342Q1069 329 1056 321Q1044 313 1023 313ZM1574 715Q1500 715 1450 699Q1401 683 1371 656Q1341 630 1326 597Q1310 564 1304 530H1524Q1526 541 1536 549Q1545 557 1574 557Q1606 557 1615 552Q1624 546 1624 534Q1624 528 1617 524Q1610 519 1588 514Q1567 508 1522 500Q1487 494 1451 484Q1415 474 1385 456Q1355 439 1337 410Q1319 380 1319 335Q1319 278 1350 238Q1380 198 1437 176Q1494 155 1574 155Q1664 155 1718 182Q1771 210 1796 252Q1820 295 1824 340H1604Q1602 324 1594 318Q1585 313 1569 313Q1552 313 1546 318Q1539 323 1539 330Q1539 341 1553 348Q1567 356 1613 362Q1647 367 1686 378Q1726 388 1762 408Q1798 427 1821 458Q1844 489 1844 534Q1844 593 1812 634Q1779 674 1719 694Q1659 715 1574 715Z"/></symbol><symbol id="w-no" viewBox="0 0 1291 715"><path d="M0 700V0H214L436 290V0H680V700H466L244 410V700ZM1001 715Q920 715 854 686Q788 656 750 595Q711 534 711 440V420Q711 333 750 274Q788 215 854 185Q920 155 1001 155Q1083 155 1148 185Q1214 215 1252 274Q1291 333 1291 420V440Q1291 530 1252 592Q1214 653 1148 684Q1083 715 1001 715ZM1001 537Q1021 537 1036 528Q1050 518 1058 496Q1065 475 1065 440V420Q1065 389 1058 370Q1050 351 1036 342Q1021 333 1001 333Q981 333 966 342Q952 351 944 370Q937 389 937 420V440Q937 475 944 496Q952 518 966 528Q981 537 1001 537Z"/></symbol></svg>
+    <a class="skip" href="#inhalt">Skip to content</a>
+    <div class="hero">
+      <header class="container top">
+        <span class="wordmark"><svg class="b-zeichen" viewBox="0 0 670 700" aria-hidden="true"><use href="#b" /></svg>OpenBetriebsrat</span>
+        <nav aria-label="Page"><a href="#offen">Source code</a><a href="/?lang=de" hreflang="de" lang="de">Deutsch</a></nav>
+      </header>
+      <main id="inhalt" class="container hero-in">
+        <h1><span class="stumm">If you say nothing, it means</span><span class="gesagt">If you say it yourselves, what counts is your</span> <span class="wort stumm" role="img" aria-label="Yes" style="width:1.844em"><svg class="leer" viewBox="0 0 1844 715" aria-hidden="true"><use href="#w-yes"/></svg><svg class="voll" viewBox="0 0 1844 715" aria-hidden="true"><use href="#w-yes"/></svg></span><span class="wort eigen gesagt" role="img" aria-label="No" style="width:1.291em"><svg class="ganz" viewBox="0 0 1291 715" aria-hidden="true"><use href="#w-no"/></svg></span></h1>
+        <fieldset class="tage">
+          <legend class="vh">Pick a day: one week under section 99 BetrVG</legend>
+            <input type="radio" name="tag" id="t0" class="vh" /><label for="t0"><span>Tue 16<span class="monat"> Mar</span></span></label>
+            <input type="radio" name="tag" id="t1" class="vh" /><label for="t1"><span>Wed 17<span class="monat"> Mar</span></span></label>
+            <input type="radio" name="tag" id="t2" class="vh" /><label for="t2"><span>Thu 18<span class="monat"> Mar</span></span></label>
+            <input type="radio" name="tag" id="t3" class="vh" checked /><label for="t3"><span>Fri 19<span class="monat"> Mar</span></span></label>
+            <input type="radio" name="tag" id="t4" class="vh" /><label for="t4"><span>Sat 20<span class="monat"> Mar</span></span></label>
+            <input type="radio" name="tag" id="t5" class="vh" /><label for="t5"><span>Sun 21<span class="monat"> Mar</span></span></label>
+            <input type="radio" name="tag" id="t6" class="vh" /><label for="t6"><span>Mon 22<span class="monat"> Mar</span></span><span class="zusatz">last day</span></label>
+            <input type="radio" name="tag" id="t7" class="vh" /><label for="t7"><span>Tue 23<span class="monat"> Mar</span></span><span class="zusatz">too late</span></label>
+        </fieldset>
+        <div class="hero-text"><p class="lead">The open-source software for works councils in Germany keeps count until your answer arrives.</p><a class="btn btn-primary" href="/app/">Open the demo</a></div>
+        <div class="hero-probe">
+          <p class="stand" role="status">
+              <span class="stumm r0">Seven days left</span>
+              <span class="stumm r1">Six days left</span>
+              <span class="stumm r2">Five days left</span>
+              <span class="stumm r3">Four days left</span>
+              <span class="stumm r4">Three days left</span>
+              <span class="stumm r5">Two days left</span>
+              <span class="stumm r6">Today is the last day</span>
+              <span class="stumm r7">Over: your consent counts as given</span>
+              <span class="gesagt">Your answer has arrived</span>
+          </p>
+          <label class="schalter"><input type="checkbox" id="nein" />Resolve on No and hand it over</label>
+        </div>
+      </main>
+    </div>
+
+    <section class="kette" aria-labelledby="h-kette">
+      <div class="container">
+        <h2 id="h-kette">Resolved does not mean answered</h2>
+        <p class="unter">The word shows only what has arrived at the employer.</p>
+        <ol>
+          <li>
+            <p class="wann">Mon 15 March</p>
+            <div><h3>The employer submits a hiring</h3><p>From tomorrow one week runs.</p></div>
+            <span class="kachel"><span class="wort" role="img" aria-label="Without an answer: Yes, 0 per cent of the period gone" style="width:1.844em;--p:0"><svg class="leer" viewBox="0 0 1844 715" aria-hidden="true"><use href="#w-yes"/></svg><svg class="voll" viewBox="0 0 1844 715" aria-hidden="true"><use href="#w-yes"/></svg></span></span>
+          </li>
+          <li>
+            <p class="wann">Thu 18 March</p>
+            <div><h3>Everybody is invited</h3><p>Hanno is on leave. The app proposes who stands in for him and says why.</p></div>
+            <span class="kachel"><span class="wort" role="img" aria-label="Without an answer: Yes, 29 per cent of the period gone" style="width:1.844em;--p:0.286"><svg class="leer" viewBox="0 0 1844 715" aria-hidden="true"><use href="#w-yes"/></svg><svg class="voll" viewBox="0 0 1844 715" aria-hidden="true"><use href="#w-yes"/></svg></span></span>
+          </li>
+          <li>
+            <p class="wann">Mon 22 March, 13:20</p>
+            <div><h3>You refuse consent, 5 to 1</h3><p>Nothing of this has arrived at the employer yet.</p></div>
+            <span class="kachel"><span class="wort" role="img" aria-label="Without an answer: Yes, 86 per cent of the period gone" style="width:1.844em;--p:0.857"><svg class="leer" viewBox="0 0 1844 715" aria-hidden="true"><use href="#w-yes"/></svg><svg class="voll" viewBox="0 0 1844 715" aria-hidden="true"><use href="#w-yes"/></svg></span></span>
+          </li>
+          <li>
+            <p class="wann">Mon 22 March, 14:20</p>
+            <div><h3>The HR department signs for it</h3><p>Only now is the request answered.</p></div>
+            <span class="kachel"><span class="wort eigen" role="img" aria-label="Your answer: No" style="width:1.291em"><svg class="ganz" viewBox="0 0 1291 715" aria-hidden="true"><use href="#w-no"/></svg></span></span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="luecke" aria-labelledby="h-luecke">
+      <div class="container">
+        <span class="kachel"><span class="wort unklar" role="img" aria-label="The word Yes, hatched: the progress is unclear" style="width:1.844em;--p:1"><svg class="leer" viewBox="0 0 1844 715" aria-hidden="true"><use href="#w-yes"/></svg><svg class="voll" viewBox="0 0 1844 715" aria-hidden="true"><use href="#w-yes"/></svg></span></span>
+        <div>
+          <h2 id="h-luecke">If a fact is missing, the date stays unclear</h2>
+          <dl>
+            <div><dt>When did it arrive?</dt><dd>Without a day of receipt there is no date. The request goes to the top.</dd></div>
+            <div><dt>Are the papers complete?</dt><dd>As a precaution the app names the early day and prepares a letter asking for the rest.</dd></div>
+            <div><dt>With or without notice?</dt><dd>Until that is clear it counts three days.</dd></div>
+            <div><dt>Does the period end on Good Friday?</dt><dd>You see both days and are reminded before the earlier one.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="blick" aria-labelledby="h-blick">
+      <div class="container">
+        <div class="kopf"><h2 id="h-blick">What must go out today is at the top</h2><p>Ten invented requests from the demo. Names appear only inside a request. You can read in your Excel list, and the app calculates every period again.</p></div>
+        <div class="bilder">
+          <picture><source media="(prefers-color-scheme: dark)" srcset="/landing/uebersicht-en-dark.webp" /><img src="/landing/uebersicht-en.webp" width="2560" height="1640" loading="lazy" alt="Overview of the app: requests in the groups Clear up and Today, each with its word, the last day and the next step" /></picture>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="/landing/telefon-en-dark.webp" /><img src="/landing/telefon-en.webp" width="780" height="1640" loading="lazy" alt="The same overview on a phone" /></picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="papier" aria-labelledby="h-papier">
+      <div class="container">
+        <img src="/landing/niederschrift.webp" width="1240" height="1754" loading="lazy" alt="Sample minutes with invented details, in German: agenda, wording, votes and two lines for signatures" />
+        <div>
+          <h2 id="h-papier">Two signatures, by hand</h2>
+          <p>The minutes grow out of the agenda. You print them, sign them and add the scan.</p><p>After that the text is locked. Objections are added as an annex. Letters and minutes are in German, because German law applies.</p>
+          <p><a href="/landing/niederschrift-muster.pdf">Open the sample (PDF, German)</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lesen" aria-labelledby="h-lesen">
+      <div class="container">
+        <h2 id="h-lesen">Whoever runs the server can get at the data</h2>
+        <table>
+          <caption class="vh">Who can technically reach the data</caption>
+          <thead><tr><th scope="col">Where it runs</th><th scope="col">Who can reach it</th><th scope="col">What helps</th></tr></thead>
+          <tbody>
+              <tr><th scope="row">At the employer</th><td>Its IT staff, through backups too</td><td>Put in writing who has access</td></tr>
+              <tr><th scope="row">In the works council office</th><td>Whoever has an account on the computer</td><td>Lock room and computer, look after the backup yourselves</td></tr>
+              <tr><th scope="row">At a service provider</th><td>Its operating staff</td><td>A data processing contract before real data goes in</td></tr>
+          </tbody>
+        </table>
+        <p class="unter">The app has no role for the employer.</p>
+      </div>
+    </section>
+
+    <section class="offen" id="offen" aria-labelledby="h-offen">
+      <div class="container">
+        <h2 id="h-offen">Open source, run by you or by us</h2>
+        <dl>
+          <div><dt>Run it yourselves</dt><dd>Free of charge, with every function. Licence: AGPL-3.0. <a href="https://github.com/krautdawg/openbetriebsrat">See the source code</a></dd></div>
+          <!--interest--><div><dt>Have it run for you</dt><dd>A hosted version is planned and cannot be booked yet. The employer bears the necessary costs of the council’s work (section 40 BetrVG). <a href="%CONTACT_URL%">Tell us you are interested</a> %INTEREST_NOTE%</dd></div><!--/interest-->
+          <!--signup--><div><dt>Have it run for you</dt><dd>We run the app for you, free to try for 60 days and without payment details. After that it costs €948 net per council and year (€1,128.12 with 19% VAT). Only the employer enters into the contract: it orders and pays online through a link you pass on. Personnel cases stay closed until it has accepted the contract. The employer bears the necessary costs of the council’s work (section 40 BetrVG). <a href="%CONTACT_URL%">Ask a question</a><br /><a class="btn" href="%HOSTED_SIGNUP_URL%">Create an account</a></dd></div><!--/signup-->
+          <div><dt>With AI agents</dt><dd>An MCP server and a plugin for Claude are included; access is off at first. An agent calculates periods and drafts agendas. It does not get to see requests, resolutions or minutes.</dd></div>
+          <div><dt>Not included yet</dt><dd>Works council elections, time records, committees, substitutes across several lists. Staff councils of the public sector and of the churches follow other laws.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="schluss">
+          <span class="wort eigen" role="img" aria-label="Yes, underlined: your own answer" style="width:1.844em"><svg class="ganz" viewBox="0 0 1844 715" aria-hidden="true"><use href="#w-yes"/></svg></span>
+          <div><h2>Even a Yes is better said by you</h2><a class="btn btn-primary" href="/app/">Open the demo</a></div>
+        </div>
+        <div class="fuss"><p>All people and requests on this page are invented. The app calculates, reminds and keeps order. It gives no legal advice. It follows German law; the German texts govern.</p>%FOOTER%</div>
+      </div>
+    </footer>
+  </body>
+</html>

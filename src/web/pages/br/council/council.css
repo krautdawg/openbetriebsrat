@@ -1,0 +1,36 @@
+/* Hallmark · scope: app component · theme: DESIGN.md of OpenBetriebsrat · the place on the list stands in front of the name, as in the result of the election */
+/* People of the council */
+.sitze { margin: var(--s-3) 0 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
+.sitze > li { display: flex; align-items: center; gap: var(--s-1) var(--s-5); min-height: 80px; padding-block: var(--s-2); border-bottom: 1px solid var(--line); }
+.platz { flex: none; width: 104px; color: var(--ink-2); font-size: var(--text-sm); line-height: 1.25; overflow-wrap: anywhere; }
+.platz b { display: block; color: var(--ink); font: var(--weight-display) var(--text-xl)/1.1 var(--font-display); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.wer { flex: 1; min-width: 0; }
+.wer h3 { font: 650 var(--text-md)/1.3 var(--font-text); }
+.wer h3 button { min-height: 32px; padding: 0; border: 0; background: none; color: var(--ink); font: inherit; text-align: left; text-decoration: underline 1px var(--line-strong); text-underline-offset: 0.2em; cursor: pointer; }
+.wer h3 button:hover { text-decoration: underline 2px currentColor; }
+.wer p, .zugang { color: var(--ink-2); font-size: var(--text-sm); line-height: 1.4; }
+.zugang { flex: none; width: 12rem; }
+.sitze .frei h3 { color: var(--ink-2); font-weight: 400; }
+.council-prose { max-width: 70ch; }
+.council-next { margin-top: var(--s-6); }
+
+/* What the chair should look at */
+.hinweise { margin: var(--s-3) 0 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
+.hinweise li { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); gap: var(--s-1) var(--s-5); padding-block: var(--s-3); border-bottom: 1px solid var(--line); }
+.hinweise b { font-weight: 650; }
+.hinweise p { grid-column: 2; color: var(--ink-2); font-size: var(--text-sm); }
+
+.council-acts { display: grid; gap: var(--s-2); }
+.council-start { display: grid; gap: var(--s-4); margin-top: var(--s-6); }
+.council-start h3 { margin: 0; }
+.council-gone summary { width: fit-content; min-height: var(--control-h); font-weight: 650; line-height: var(--control-h); cursor: pointer; }
+
+@media (max-width: 760px) {
+  .sitze > li { flex-wrap: wrap; gap: 0 var(--s-4); }
+  .platz { width: 76px; align-self: flex-start; }
+  .sitze > li:has(.platz) .zugang { padding-left: calc(76px + var(--s-4)); }
+  .zugang { width: 100%; }
+  .wer h3 button { min-height: 44px; }
+  .hinweise li { grid-template-columns: minmax(0, 1fr); }
+  .hinweise p { grid-column: 1; }
+}
